@@ -1,0 +1,8 @@
+curl -X POST \
+  -H 'Content-Type: application/json' \
+  -H 'Authorization: Bearer $TOKEN' \
+  -d '{"q":"hello","limit":10}' \
+  https://api.example.com/v2/search
+
+# the trick is -d implies POST so you can drop -X
+# but keep it for readability when sharing snippets

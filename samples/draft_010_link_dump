@@ -1,0 +1,6 @@
+https://example.com/post/why-static-types-pay-off
+https://example.com/talk/observability-without-tears
+https://example.com/repo/great-prompt-eval-harness
+https://example.com/post/lessons-from-running-postgres-at-scale
+
+read later. mostly the postgres one — we hit the connection storm last month and i still don't have a clean mental model.

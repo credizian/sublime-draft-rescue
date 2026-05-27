@@ -1,0 +1,10 @@
+stand-up wed
+- finished migrating the rate-limit cache to redis cluster
+- p99 down from 240 → 95ms
+- still need to backfill the orphan keys
+- next: instrument the cache miss rate, target < 2%
+
+todo
+- ping platform team about the cred rotation timeline
+- close out PR #847
+- 1:1 prep for thursday

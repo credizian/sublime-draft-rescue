@@ -1,0 +1,7 @@
+2024-03-14 14:22:01.041 [INFO]  RequestId=abc-123 path=/v2/search duration_ms=42
+2024-03-14 14:22:01.085 [WARN]  RequestId=abc-123 cache miss
+2024-03-14 14:22:01.140 [INFO]  RequestId=abc-123 db.query duration_ms=51
+2024-03-14 14:22:01.142 [ERROR] RequestId=abc-123 ResponseStatus=500 err="invalid auth token"
+2024-03-14 14:22:01.143 [INFO]  RequestId=abc-123 path=/v2/search duration_ms=102
+
+# pasted these to compare against the new run after the auth fix

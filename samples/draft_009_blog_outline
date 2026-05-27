@@ -1,0 +1,10 @@
+draft post: "the cost of premature abstraction"
+
+- intro: that time we DRY'd the user model across 3 services
+- the thing it saved us (none, really)
+- the thing it cost us (~3 sprints of coordination tax)
+- when DRY pays off
+- when WET wins
+- closing: rule of 3 is wrong; rule of 'feel the pain twice' is better
+
+ETA: weekend
